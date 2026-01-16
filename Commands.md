@@ -9,8 +9,8 @@ All AC commands start with /ac {command}
 
 Different AC modes:
 1. All checks
-2. Flight only
-3. PvP (kinda has most the checks)
+2. Flight, Spider, And Speed
+3. PvP 
 4. Chat spam
 
 "/ac stop" this stops the AC if its running
@@ -19,4 +19,4 @@ Different AC modes:
 
 "/ac checkop {player}" I'm pretty sure normal players can run this but its to tell if someone is impersonating an admin
 
-"/ac reload" reloads the Anti-Cheat if there is a problem or something
+"/ac reload" reloads the Anti-Cheat if there is a problem or if the config file was changed
