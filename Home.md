@@ -1,5 +1,4 @@
 # Welcome to the AvA-Anti-Cheat wiki!
-t
 
 AvA-Anti-Cheat is a Bukkit/Spigot anti-cheat plugin for Minecraft Java Edition servers. It is designed to help server owners detect common cheating behavior, reduce unfair gameplay, and keep the server environment fair and enjoyable for everyone.
 
